@@ -190,7 +190,7 @@ Before deploying, test these features:
 - [X] Voice input works (click Speak button)
 - [X] Voice output is clear and slow
 - [X] Text input works as fallback
-- [ ] Repeat button plays last message
+- [X] Repeat button plays last message
 - [X] Chat bubbles display correctly
 - [X] Messages persist during session
 - [X] Mobile responsiveness
